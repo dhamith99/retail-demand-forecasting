@@ -1,3 +1,5 @@
+# Configuration settings for the retail demand forecasting pipeline.
+
 """Central place for paths and column names. Change a path here, nowhere else."""
 
 DATA_RAW_PATH = "data/raw/sales.csv"
